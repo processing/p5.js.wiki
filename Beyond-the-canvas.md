@@ -1,12 +1,4 @@
-As you have seen, createCanvas creates an HTML5 Canvas, a special element you can draw graphics into. However, using the p5.dom add-on library, p5.js can also be used to create and interact with HTML elements outside of the graphics canvas. This tutorial will explain more about how to use p5.dom.
-
-## Including the p5.dom library
-
-First, you will need to include the p5.dom.js file in your HTML. If you are using the example project it should already be there, you just need to uncomment the line in index.html that links to it. Otherwise, [download](https://github.com/processing/p5.js/blob/master/lib/addons/p5.dom.js) the file and add this line to your HTML header:
-
-```html
-<script type='text/javascript' src='relative/path/to/your/p5.dom.js'>
-```
+As you have seen, `createCanvas` creates an HTML5 Canvas, a special element you can draw graphics into. However, p5.js can also be used to create and interact with HTML elements outside of the graphics canvas. This tutorial will explain how to do this and more with p5.dom.
 
 ## Storing pointers and calling methods
 
