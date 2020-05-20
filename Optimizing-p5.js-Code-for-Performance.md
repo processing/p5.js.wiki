@@ -50,14 +50,6 @@ text("FPS: " + fps.toFixed(2), 10, height - 10);
 
 With Chrome or the p5 editor, you can open up the developer tools and turn on the "Show FPS meter" options to get a graph of FPS. This is nice because it allows you to see how the FPS changes over time.
 
-In Chrome, open the developer tools (Windows hotkey: `Ctrl + Shift + I` or `F12`, Mac hotkey:  `Cmd + Opt + I`) and then follow these instructions:
-
-![Enabling FPS Meter in Chrome](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/chrome-show-fps.gif)
-
-In the p5 Editor:
-
-![Enabling FPS Meter in p5 Editor](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/editor-show-fps.gif)
-
 ### Manual Profiling
 
 To find out how long a piece of code takes to run, you want to know the time when the code starts running and the time when it finishes running. In p5, you can get the current time in milliseconds using [`millis()`](http://p5js.org/reference/#/p5/millis). (Under the hood, this function just returns the result of a native JS method: [`performance.now()`](https://developer.mozilla.org/en-US/docs/Web/API/Performance/now).)
@@ -159,24 +151,24 @@ The speed boost you will get depends on the specific p5 methods you are using. I
     Chrome, running methods 10000000x times:
 
     	p5.random took:     	283.88ms
-    	Math.random took: 		190.01ms
+    	Math.random took: 	190.01ms
 
     	p5.sin took:            481.14ms
     	Math.sin took:          338.33ms
 
     	p5.min took:        	781.41ms
-    	Math.min took:    		538.15ms
+    	Math.min took:    	538.15ms
 
     p5 Editor, running methods 10000000x times:
 
     	p5.random took:     	2430.28ms
-    	Math.random took: 		85.56ms
+    	Math.random took: 	85.56ms
 
     	p5.sin took:        	2337.90ms
-    	Math.sin took:    		265.94ms
+    	Math.sin took:    	265.94ms
 
     	p5.min took:        	8335.63ms
-    	Math.min took:    		5308.00ms
+    	Math.min took:    	5308.00ms
 
 ### Image Processing
 
@@ -190,15 +182,9 @@ You have a number of options when it comes to resizing/sampling:
 2.  Resize the image using p5.Image's [resize](http://p5js.org/reference/#/p5.Image/resize) method. Here, you are at the whim of the browser for how it handles downsampling interpolation. (Well, you do have some not quite fully supported [control](https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering)...)
 3.  Sample the image by only using every 2nd (or 3rd or 4th, etc.) pixel.  Dead simple and effective, but you can potentially lose thin details in the image if you skip a lot of pixels.
 
-See [code/resizing-images](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/resizing-images/) for an application of each method. Practically speaking, these appear to have roughly same performance.  Here's a 1200 x 800 image of a blackberry ([source](https://www.flickr.com/photos/lodefink/958569742/)) resized to 120 x 80 with the three methods:
+See [code/resizing-images](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/resizing-images/) for an application of each method. Practically speaking, these appear to have roughly same performance. If you can, resizing the image beforehand gives you the most control over the final visuals. If you can't (e.g. processing frames of a video), sampling or resizing should serve you well.
 
-![](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/resizing-comparison.png)
-
-If you can, resizing the image beforehand gives you the most control over the final visuals. If you can't (e.g. processing frames of a video), sampling or resizing should serve you well.
-
-One last note! If you are doing drastic resizing of an image or you have an image with important fine details (e.g. vector art, line drawing, detailed patterns, etc.), sampling or resizing can give pretty poor results. Here's a 1900 x 1900 floral pattern ([source](http://www.publicdomainpictures.net/pictures/60000/velka/vintage-floral-wallpaper-pattern.jpg#.V6ejBINAuqk.link)) resized to 100 x 100:
-
-![](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/drastic-resizing-comparison.png)
+One last note! If you are doing drastic resizing of an image or you have an image with important fine details (e.g. vector art, line drawing, detailed patterns, etc.), sampling or resizing can give pretty poor results.
 
 That last method - iterative resizing - can also be found in [code/resizing-images](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/resizing-images/). The approach - taken from this [stack overflow answer](http://stackoverflow.com/a/19262385) - is to resize the image in steps. This is helpful when you can't resize an image ahead of time, and the regular resizing approach is dropping important details.
 
@@ -222,9 +208,7 @@ There are a number of ways you can batch your changes and avoid layout thrashing
 
 If you are running into DOM performance issues, your best approach is likely to take control and go with plain JavaScript or use a DOM manipulation library (e.g. [fastdom](https://github.com/wilsonpage/fastdom)). See [code/reflow-dom-manipulation](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/reflow-dom-manipulation/) for a performance test of DOM manipulation in p5 vs native JS. In that case, native JS that avoids reflow is **~400x - 500x** times faster.
 
-Before rewriting your code, make sure that layout thrashing is the problem! The [timeline tool](https://developers.google.com/web/tools/chrome-devtools/profile/evaluate-performance/timeline-tool?utm_source=dcc&utm_medium=redirect&utm_campaign=2016q3) in Chrome is a good place to start. It will highlight code that is likely causing a forced reflow, and it can show you how much time is spent rendering the page vs running the JS:
-
-![](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/timeline.png)
+Before rewriting your code, make sure that layout thrashing is the problem! The [timeline tool](https://developers.google.com/web/tools/chrome-devtools/profile/evaluate-performance/timeline-tool?utm_source=dcc&utm_medium=redirect&utm_campaign=2016q3) in Chrome is a good place to start. It will highlight code that is likely causing a forced reflow, and it can show you how much time is spent rendering the page vs running the JS.
 
 #### Minimize Searching
 
@@ -249,7 +233,7 @@ See [code/cache-dom-lookups](https://github.com/processing/p5.js-website/blob/ma
 
 ### Math Tips
 
--   When you need to compare distances between points or magnitudes of vectors, try using distance squared or magnitude squared ([p5.Vector.magSq](http://p5js.org/reference/#/p5.Vector/magSq)). See [code/distance-squared](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/distance-squared/) for a performance test.
+-   When you need to compare distances between points or magnitudes of vectors, try using distance squared or magnitude squared ([p5.Vector.magSq](http://p5js.org/reference/#/p5.Vector/magSq)).
 
     ```js
     function distSquared(x1, y1, x2, y2) {
