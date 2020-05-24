@@ -111,7 +111,7 @@ This tutorial was written using a [build](https://github.com/processing/p5.js-we
 
 ### Disable the Friendly Error System (FES)
 
-When you use the non-minified p5.js file (as opposed to p5.min.js), there is a friendly error system that will warn you at times, for example, if you input unexpected arguments into a function. This error checking system can significantly slow down your code (up to ~10x in some cases). See the [friendly error performance test](https://github.com/processing/p5.js-website/blob/master/contributor_docs/friendly_error_system.md).
+When you use the non-minified p5.js file (as opposed to p5.min.js), there is a friendly error system that will warn you at times, for example, if you input unexpected arguments into a function. This error checking system can significantly slow down your code (up to ~10x in some cases). See the [friendly error performance test](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md).
 
 You can disable this with one line of code at the top of your sketch:
 
