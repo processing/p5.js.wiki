@@ -8,10 +8,10 @@ A complete list of tutorials can be found on the p5.js [learn page](http://p5js.
 * [Learn](http://p5js.org/learn/): Tutorials introducing different p5.js topics
 * [Examples](http://p5js.org/examples/): Short, prototypical examples exploring the basics of programming with p5.js
 
-### If you are interested in developing p5.js, please see the [contributor_docs](https://github.com/processing/p5.js/tree/master/contributor_docs) folder in the repository.
-The [README](https://github.com/processing/p5.js/blob/master/developer_docs/README.md) in this folder contains an overview of how to contribute, build the library, test the code, and update the documentation. Here are some further resources for p5.js development:
+### If you are interested in developing p5.js, please see the [contributor_docs](https://github.com/processing/p5.js/tree/main/contributor_docs) folder in the repository.
+The [README](https://github.com/processing/p5.js/blob/main/developer_docs/README.md) in this folder contains an overview of how to contribute, build the library, test the code, and update the documentation. Here are some further resources for p5.js development:
 
 * [p5.js Contribute page](http://p5js.org/community/): Learn about different ways to contribute to p5.js
-* [Community Statment and Code of Conduct](https://github.com/processing/p5.js/blob/master/CODE_OF_CONDUCT.md): A guide on what we value and how to best interact within the community
+* [Community Statment and Code of Conduct](https://github.com/processing/p5.js/blob/main/CODE_OF_CONDUCT.md): A guide on what we value and how to best interact within the community
 * [p5.js Overview](https://github.com/processing/p5.js/wiki/p5.js-overview): An overview of the main features and functionality of p5.js
-* [Development Guide](https://github.com/processing/p5.js/tree/master/contributor_docs): How to contribute to p5.js software development
+* [Development Guide](https://github.com/processing/p5.js/tree/main/contributor_docs): How to contribute to p5.js software development
