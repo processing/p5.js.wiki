@@ -67,7 +67,7 @@ let elapsed = end - start;
 console.log("This took: " + elapsed + "ms.")
 ```
 
-Usually, you will want to run the code you are trying to profile many times and then find the average time that it took to run. See any of the performance tests in [code/](https://github.com/processing/p5.js-website/blob/master/tutorials/performance/code/) for examples.
+Usually, you will want to run the code you are trying to profile many times and then find the average time that it took to run. See any of the performance tests in [code/](https://github.com/processing/p5.js-website/blob/main/tutorials/performance/code/) for examples.
 
 Note: `console.log()` and `println()` will definitely slow down your code, so be sure to remove them from the final version of your project!
 
@@ -77,9 +77,9 @@ Again, the developer tools in Chrome and the p5 editor come to the rescue with s
 
 When you want to profile your code, open the developer tools (hamburger icon in the p5 editor). Go to the "Profiles" tab, select "Collect JavaScript CPU Profile" and hit start. This will start timing your code. When you've recorded a large  enough sample, stop the recording and take a look at the results:
 
-![Chrome CPU Profiler](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/chrome-cpu-profile.jpg)
+![Chrome CPU Profiler](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/images/chrome-cpu-profile.jpg)
 
-It's helpful to look at the CPU profiler results for some real code. The recording for this section is a p5 sketch that gets an image from the webcam, sorts the pixels by hue and then draws them to the screen (see [code/cpu-profiler-demo](https://github.com/processing/p5.js-website/blob/master/tutorials/performance/code/cpu-profiler-demo/)). There are  four main functions:
+It's helpful to look at the CPU profiler results for some real code. The recording for this section is a p5 sketch that gets an image from the webcam, sorts the pixels by hue and then draws them to the screen (see [code/cpu-profiler-demo](https://github.com/processing/p5.js-website/blob/main/tutorials/performance/code/cpu-profiler-demo/)). There are  four main functions:
 
 -   `samplePixels` - gets a set of pixels from the camera
 -   `sortPixels` - sorts the sampled pixels
@@ -92,7 +92,7 @@ From the total times, we can see that roughly equal amounts of time were spent i
 
 If you switch the view of the recording from "Heavy (Bottom Up)" to "Chart," you can get a better sense of the breakdown and interactively explore the recording:
 
-![Chrome CPU Profiler](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/images/chrome-cpu-flame.gif)
+![Chrome CPU Profiler](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/images/chrome-cpu-flame.gif)
 
 Given that the CPU profiler is simply going to show you a table that has function names, it is important for the functions in your code to actually have names. So you should:
 
@@ -107,11 +107,11 @@ If you have a suspicion that a p5.js function has low performance or think that 
 
 ## p5 Performance Tips
 
-This tutorial was written using a [build](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/p5) of the p5.js master branch on 7/21/16. This might mean that some of the features or optimizations that are mentioned haven't rolled out in a release on the p5.js website yet. If you want to create your own custom build from the master branch, you can follow the instructions [here](https://github.com/processing/p5.js/wiki/Development#setup).
+This tutorial was written using a [build](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/p5) of the p5.js main branch on 7/21/16. This might mean that some of the features or optimizations that are mentioned haven't rolled out in a release on the p5.js website yet. If you want to create your own custom build from the main branch, you can follow the instructions [here](https://github.com/processing/p5.js/wiki/Development#setup).
 
 ### Disable the Friendly Error System (FES)
 
-When you use the non-minified p5.js file (as opposed to p5.min.js), there is a friendly error system that will warn you at times, for example, if you input unexpected arguments into a function. This error checking system can significantly slow down your code (up to ~10x in some cases). See the [friendly error performance test](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md).
+When you use the non-minified p5.js file (as opposed to p5.min.js), there is a friendly error system that will warn you at times, for example, if you input unexpected arguments into a function. This error checking system can significantly slow down your code (up to ~10x in some cases). See the [friendly error performance test](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md).
 
 You can disable this with one line of code at the top of your sketch:
 
@@ -138,7 +138,7 @@ If possible, you can try switching platforms. As of p5.js v0.5.2 and p5 editor v
 -   Chrome outperforms Firefox, IE & Edge.
 -   Firefox outperforms IE & Edge.
 
-These are generalizations that depend on the specific code you are trying to run and what version of the platform you are using. See the [particle system performance test](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/platforms-test/) for a real example.
+These are generalizations that depend on the specific code you are trying to run and what version of the platform you are using. See the [particle system performance test](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/platforms-test/) for a real example.
 
 ### Use Native JS in Bottlenecks
 
@@ -146,7 +146,7 @@ If you know where your performance bottleneck is in your code, then you can spee
 
 Many of the p5 methods come with an overhead. For example: `sin(...)` needs to check whether p5 is in degree mode or radian mode before it can calculate the sin; `random(...)` needs to check whether you have passed in a max and/or min before calculating a random value. In both of these cases, you can just use `Math.random(...)` or `Math.sin(...)`.
 
-The speed boost you will get depends on the specific p5 methods you are using. In v0.5.3, many methods have been optimized (e.g. `abs`, `sqrt`, `log`), but you can still see a performance boost for using `Math.random`, `Math.sin`, `Math.min` over their p5 counterparts. This is especially true for v0.6.0 of the p5 editor. See the [native vs p5 performance test](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/native-vs-p5/):
+The speed boost you will get depends on the specific p5 methods you are using. In v0.5.3, many methods have been optimized (e.g. `abs`, `sqrt`, `log`), but you can still see a performance boost for using `Math.random`, `Math.sin`, `Math.min` over their p5 counterparts. This is especially true for v0.6.0 of the p5 editor. See the [native vs p5 performance test](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/native-vs-p5/):
 
     Chrome, running methods 10000000x times:
 
@@ -182,11 +182,11 @@ You have a number of options when it comes to resizing/sampling:
 2.  Resize the image using p5.Image's [resize](http://p5js.org/reference/#/p5.Image/resize) method. Here, you are at the whim of the browser for how it handles downsampling interpolation. (Well, you do have some not quite fully supported [control](https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering)...)
 3.  Sample the image by only using every 2nd (or 3rd or 4th, etc.) pixel.  Dead simple and effective, but you can potentially lose thin details in the image if you skip a lot of pixels.
 
-See [code/resizing-images](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/resizing-images/) for an application of each method. Practically speaking, these appear to have roughly same performance. If you can, resizing the image beforehand gives you the most control over the final visuals. If you can't (e.g. processing frames of a video), sampling or resizing should serve you well.
+See [code/resizing-images](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/resizing-images/) for an application of each method. Practically speaking, these appear to have roughly same performance. If you can, resizing the image beforehand gives you the most control over the final visuals. If you can't (e.g. processing frames of a video), sampling or resizing should serve you well.
 
 One last note! If you are doing drastic resizing of an image or you have an image with important fine details (e.g. vector art, line drawing, detailed patterns, etc.), sampling or resizing can give pretty poor results.
 
-That last method - iterative resizing - can also be found in [code/resizing-images](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/resizing-images/). The approach - taken from this [stack overflow answer](http://stackoverflow.com/a/19262385) - is to resize the image in steps. This is helpful when you can't resize an image ahead of time, and the regular resizing approach is dropping important details.
+That last method - iterative resizing - can also be found in [code/resizing-images](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/resizing-images/). The approach - taken from this [stack overflow answer](http://stackoverflow.com/a/19262385) - is to resize the image in steps. This is helpful when you can't resize an image ahead of time, and the regular resizing approach is dropping important details.
 
 #### Frontload Image Processing
 
@@ -206,7 +206,7 @@ Here's a [gist](https://gist.github.com/paulirish/5d52fb081b3570c81e3a) that lis
 
 There are a number of ways you can batch your changes and avoid layout thrashing. Unfortunately, p5.Element and the p5.dom addon do not currently give you a lot of room for batching. For instance, creating a p5.element will cause layout thrashing (via `offsetWidth` and `offsetHeight`).
 
-If you are running into DOM performance issues, your best approach is likely to take control and go with plain JavaScript or use a DOM manipulation library (e.g. [fastdom](https://github.com/wilsonpage/fastdom)). See [code/reflow-dom-manipulation](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/reflow-dom-manipulation/) for a performance test of DOM manipulation in p5 vs native JS. In that case, native JS that avoids reflow is **~400x - 500x** times faster.
+If you are running into DOM performance issues, your best approach is likely to take control and go with plain JavaScript or use a DOM manipulation library (e.g. [fastdom](https://github.com/wilsonpage/fastdom)). See [code/reflow-dom-manipulation](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/reflow-dom-manipulation/) for a performance test of DOM manipulation in p5 vs native JS. In that case, native JS that avoids reflow is **~400x - 500x** times faster.
 
 Before rewriting your code, make sure that layout thrashing is the problem! The [timeline tool](https://developers.google.com/web/tools/chrome-devtools/profile/evaluate-performance/timeline-tool?utm_source=dcc&utm_medium=redirect&utm_campaign=2016q3) in Chrome is a good place to start. It will highlight code that is likely causing a forced reflow, and it can show you how much time is spent rendering the page vs running the JS.
 
@@ -229,7 +229,7 @@ function draw() {
 }
 ```
 
-See [code/cache-dom-lookups](https://github.com/processing/p5.js-website/blob/master/dist/assets/learn/performance/code/cache-dom-lookups/) for a performance test. In the test, caching the element was ~10x faster than constantly re-searching for the element. The performance boost will vary depending on the depth of your DOM tree and the complexity of your selector.
+See [code/cache-dom-lookups](https://github.com/processing/p5.js-website/blob/main/dist/assets/learn/performance/code/cache-dom-lookups/) for a performance test. In the test, caching the element was ~10x faster than constantly re-searching for the element. The performance boost will vary depending on the depth of your DOM tree and the complexity of your selector.
 
 ### Math Tips
 
