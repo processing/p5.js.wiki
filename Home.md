@@ -9,7 +9,7 @@ A complete list of tutorials can be found on the p5.js [learn page](http://p5js.
 * [Examples](http://p5js.org/examples/): Short, prototypical examples exploring the basics of programming with p5.js
 
 ### If you are interested in developing p5.js, please see the [contributor_docs](https://github.com/processing/p5.js/tree/main/contributor_docs) folder in the repository.
-The [README](https://github.com/processing/p5.js/blob/main/developer_docs/README.md) in this folder contains an overview of how to contribute, build the library, test the code, and update the documentation. Here are some further resources for p5.js development:
+The [README](https://github.com/processing/p5.js/blob/main/contributor_docs/README.md) in this folder contains an overview of how to contribute, build the library, test the code, and update the documentation. Here are some further resources for p5.js development:
 
 * [p5.js Contribute page](http://p5js.org/community/): Learn about different ways to contribute to p5.js
 * [Community Statment and Code of Conduct](https://github.com/processing/p5.js/blob/main/CODE_OF_CONDUCT.md): A guide on what we value and how to best interact within the community
