@@ -425,7 +425,7 @@ new p5(function (p) {
      * Why use global vs instance mode?
      * Explanation of syntax for each setup. For instance mode, some explanation of closures, scope.
      * What are the different options for using each?
-The [global](https://github.com/processing/p5.js/tree/master/examples/instantiation-global) and [instance](https://github.com/processing/p5.js/tree/master/examples/instantiation-instance) example cases are a good place to start.
+The [global](https://github.com/processing/p5.js/tree/main/examples/instantiation-global) and [instance](https://github.com/processing/p5.js/tree/main/examples/instantiation-instance) example cases are a good place to start.
 
 8. **Developer page, extended version. [LUISA]** This could be a great task for someone less experienced with JS or JS development. You could start by copying the [current developer page](https://github.com/processing/p5.js/wiki/Development) into a new wiki page, then working through each step of the development setup process, and add a few sentences/paragraphs of lay mans explanation anywhere you would have liked to see it.
 
