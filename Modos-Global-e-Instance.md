@@ -45,7 +45,7 @@ Esto puede ser un poco confuso, así que analícemoslo por partes.
 var myp5 = new p5(s);
 ```
 
-Esta parte nos debiera hacer sentido. Estamos creando un nuevo objeto llamado `myp5` (el nombre inventado de nuestra variable).  La llamamos meidante el constructor `new p5()`.  El código para `function p5()` puede ser encontrado en el [código fuente de p5.js](https://github.com/lmccart/p5.js/blob/master/src/core/core.js#L28). Pero no estamos solo creando un bosquejo "en blanco", estamos pasando un arugmento llamado `s` que servirá como la base para el código de ese bosquejo. 
+Esta parte nos debiera hacer sentido. Estamos creando un nuevo objeto llamado `myp5` (el nombre inventado de nuestra variable).  La llamamos meidante el constructor `new p5()`.  El código para `function p5()` puede ser encontrado en el [código fuente de p5.js](https://github.com/lmccart/p5.js/blob/main/src/core/core.js#L28). Pero no estamos solo creando un bosquejo "en blanco", estamos pasando un arugmento llamado `s` que servirá como la base para el código de ese bosquejo. 
 
 ¿Y qué es `s`?
 
