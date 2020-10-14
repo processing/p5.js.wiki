@@ -31,7 +31,7 @@ JavaScript has an interesting history. It was created in 1995 by Brendan Eich in
 &nbsp;&nbsp;&nbsp;[If else](#if)  
 &nbsp;&nbsp;&nbsp;[Ternary conditional](#the-ternary-conditional-operator)   
 &nbsp;&nbsp;&nbsp;[Comparison issues, loose vs strict](#comparison-issues)    
-&nbsp;&nbsp;&nbsp;[Switch](#switch-statement)  
+&nbsp;&nbsp;&nbsp;[Switch and Case](#switch-and-case-statement)  
 [Loops](#loops)      
 &nbsp;&nbsp;&nbsp;[While](#while-)  
 &nbsp;&nbsp;&nbsp;[Do while](#do-while-)  
@@ -964,7 +964,7 @@ Warning: some comparisons between variables that you think would return a clear 
 
 The "===" and "!==" operator set were introduced at JavaScript 1.3 to provide exact comparison - things must be the same type and the same value to be equal. The only thing that is equal to Boolean `true` is another Boolean `true`, not 1 or "1" or [1]. It's advisable to always use the === and !== versions, but the "==" and "!=" are so common in other languages your fingers will type them without thinking. This is all a legacy from the early days. Here are the gory details: [Comparison tables](http://dorey.github.io/JavaScript-Equality-Table/)
 
-### Switch{} statement
+### Switch{} and case statement
 
 Rather than a long if/else chain, we can select among simple options with a switch statement.
 ```javascript
@@ -987,9 +987,11 @@ switch ( userInput ) {
     console.log("Unexpected user input", userInput);
 }
 ```
-This is neat and clear. If you omit the `break` the code will "fall through" to the next case. This is generally error-prone, a reader often doesn't notice it, and then you create hours of head scratching, most likely for yourself.
+This is neat and clear. If you omit the `break` the code will "fall through" to the next case. This is generally error-prone, a reader often doesn't notice it, and then you create hours of head scratching (most likely for yourself).
 
-Always use the `default` catcher, even if you think it can never happen.
+Also, always use the `default` catcher, even if you think it can never happen. Something may change in future and some unexpected value will come into the `switch` and the `default` catcher will alert you.
+
+The values in the `case` clause can be any constant. Examples: `case 1`, `case 23.45`, `case "a"`, `case "bcd"`. Note that `case` uses exact === comparison, so `case "1"` and `case 1` are NOT the same. This can catch you out a lot in p5.js, eg. user input from an HTML widget callback will usually deliver you a string like `"5"` and not a Number 5, so you must catch it with a `case "5"`.
 
 ## Loops
 
