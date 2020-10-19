@@ -812,6 +812,13 @@ These operators have shortcut styles, occasionally useful.
 * `===` equality with strict type checking, safer
 * `!==` inequality with strict type checking, safer
 
+Note, strings can be compared for equality with the same operators as simple scalar data types. This is quite convenient, many languages require an extra utility for string comparison. Eg. in C  `result = strcmp(str1, str2)`.
+
+```javascript
+let str1 = "Bondi Beach";
+if (str1 === "Bondi Beach") console.log("Great!");   // prints Great!
+```
+
 ### Logical, ie. Boolean logic tests
 
 ```javascript 
