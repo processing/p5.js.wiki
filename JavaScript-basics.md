@@ -648,13 +648,19 @@ Some final words on creating empty new arrays that will be populated later. This
 let arr1 = new Array(100);                     // Creates an array 100 long, all elements are undefined. 
                          
 let arr2 = []; 
-for(let i = 0; i < 100; i++) { arr2[i] = 0; }  // Same effect as arr1, but 0 is much better than undefined.
+for(let i = 0; i < 100; i++) { arr2[i] = 0; }  // Same effect as arr1, but 0 is probably better than undefined.
 
 let arr3 = new Array(100);
 arr3.fill(0);                                  // Populate all elements with 0. Probably the clearest approach.
 ```
+Also, testing for an empty array is a bit quirky. An empty array does not test "equal" to the constant [ ].
+```
+let empty1 = [];
+if(empty1 === []) console.log("test worked ok") else console.log("huh?");        // prints huh?
 
-
+if (empty1.length === 0) console.log(array is empty");                           // better
+if (Array.isArray(empty1) && empty1.length === 0) console.log("array is empty"); // even safer, empty1 might not be an array
+```
 ### Data type: Object
 
 An Object can be thought of as a collection of properties. These properties can be values of any type, including numbers, text strings, arays, other objects, and functions, which can enable the building of complex and dynamic data structures. Arrays and objects are very similar; in fact arrays are a type of object, which only have numeric indexes, and have a defined order (array[0] to array[lastone], and allow gaps in the indices (ie. undefined parts of the array), and a few other subtleties.
