@@ -115,7 +115,6 @@ One advantage of the CSS approach is that it doesn’t require modifying your sk
 With the web, though, there’s almost always more than one way to get something done, and that’s the case here as well. We can actually reposition our canvas using pure JavaScript and a bit of math. For this we’ll need the p5.dom library. You will need to add a link to it in the head of your HTML file.
 
 ```html
-```html
 <html>
   <head>
     <title>My Sketch</title>
