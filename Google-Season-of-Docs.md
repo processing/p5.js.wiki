@@ -62,3 +62,9 @@ Right now, the only documentation of the p5.js Editor features exists in YouTube
 * Expected Outcomes: Documentation of p5.js Features
 * Skills Required: Familiarity with p5.js and programming
 * Difficulty: beginner
+
+### + Expansion of Contributor Documentation
+The p5.js Editor includes a lot of code and a lot of different libraries. It would be useful to new contributors to document the project structure, as well as all of the different code libraries that are being used. 
+* Expected Outcomes: Documentation of p5.js Editor codebase
+* Skills required: JavaScript, familiarity with Github or version control
+* Difficulty: beginner, intermediate
