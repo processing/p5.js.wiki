@@ -7,7 +7,7 @@ In addition to this list, we track specific bugs and enhancements via github iss
 * [p5.js website / documentation](https://github.com/processing/p5.js-website/issues)
 * [p5.js web editor](https://github.com/processing/p5.js-web-editor)
 
-## Google Season of Docs 2019
+## Google Season of Docs 2021
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/season-of-docs). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
@@ -42,3 +42,5 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: Evelyn Masso
 * Difficulty: intermediate, advanced
+
+[p5.js Editor](https://editor.p5js.org) The p5.js Editor is a platform for creative coding, with a focus on making coding accessible for as many people as possible, including artists, designers, educators, beginners, and anyone who wants to learn. Simply by opening the website you can get started writing p5.js sketches without downloading or configuring anything. The editor is designed with simplicity in mind by limiting features and frills. We strive to listen to the community to drive the editor’s development, and to be intentional with every change. The editor is free and open-source.
