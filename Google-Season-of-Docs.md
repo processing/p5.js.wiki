@@ -44,3 +44,21 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Difficulty: intermediate, advanced
 
 [p5.js Editor](https://editor.p5js.org) The p5.js Editor is a platform for creative coding, with a focus on making coding accessible for as many people as possible, including artists, designers, educators, beginners, and anyone who wants to learn. Simply by opening the website you can get started writing p5.js sketches without downloading or configuring anything. The editor is designed with simplicity in mind by limiting features and frills. We strive to listen to the community to drive the editor’s development, and to be intentional with every change. The editor is free and open-source.
+
+### + Internationalization improvements
+Currently the p5.js Editor supports translations for Spanish, Japanese, and Hindi. A participant could translate the p5.js Editor to a language not currently supported. They could also translate the [contributor docs](https://github.com/processing/p5.js-web-editor/tree/develop/developer_docs), which have only been translated to Korean. They could also create a system for making sure translations stay in sync when there are changes to the p5.js Editor in English or the contributor docs in English. 
+* Expected Outcomes: A new editor.p5js.org translation, a new p5.js editor contributor docs translation, or a system to keep translations in sync
+* Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
+* Difficulty: beginner, intermediate, or advanced
+
+### + Hosting and self-hosting documentation
+The p5.js Editor is an open source project and therefore all of the source code is published. It is harder to publish the technical tools that are used to host the p5.js Editor at https://editor.p5js.org. Not only will documentation of all hosting tools and configurations help contributors to the project, it will help others to host their own instances if they choose to.
+* Expected Outcomes: Detailed hosting documentation, self-hosting documentation
+* Skills Required: Understanding of website hosting, familiarity with Github or version control
+* Difficulty: intermediate
+
+### + Documentation of p5.js Editor features
+Right now, the only documentation of the p5.js Editor features exists in YouTube tutorial videos, which need to be updated as new features are added. Is there a different way to document features, perhaps using gifs? Is there a way to link to this documentation from the p5.js Editor?
+* Expected Outcomes: Documentation of p5.js Features
+* Skills Required: Familiarity with p5.js and programming
+* Difficulty: beginner
