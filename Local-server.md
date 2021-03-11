@@ -13,6 +13,21 @@ By default, the Web Server won't run in the background, so keep it open for it t
 
 After launching the Web Server a new window will open. There you can click [CHOOSE FOLDER] and select the folder with the HTML page for your sketch. Now you can just click on the Web Server URL (`http://127.0.0.1:8887` by default) to see and open your sketch. If you name your sketch HTML page `index.html` and enable `Automatically show index.html`, your sketch will load as soon as you open the URL!
 
+
+# VS Code Live Server
+
+Using the [Live Server extension for VS Code](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) we can easily run a development web server for any local folder. 
+
+Instructions:
+- Open the VS Code extension manager (`CTRL-SHIFT-X` / `CMD-SHIFT-X`) 
+- Search for and install the [Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer).
+- Add a p5.js project folder to your VS Code Workspace.
+- With your project's `index.html` or `sketch.js` file open, start the Live Server using the "Go Live" button in the status bar, or by using `ALT-L` `ALT-O`.
+- Your sketch should now open in your default browser at location: `127.0.0.1:5500`
+
+**Another handy VS Code extension is [p5.vscode](https://marketplace.visualstudio.com/items?itemName=samplavigne.p5-vscode) which includes a project generator, an easy way to install contributor libraries, and adds p5.js autocompletion support.** 
+
+
 # Python SimpleHTTPServer
 
 If you need a quick web server running and you don't want to mess with setting up apache or something similar, then Python can help. Python comes with a simple builtin HTTP server. With the help of this little HTTP server you can turn any directory in your system into your web server directory. The only thing you need to have installed is [Python](https://www.python.org/downloads/) (Python is already installed if you are using Mac OS X).
