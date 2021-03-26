@@ -73,7 +73,7 @@ As of March 2021, we have over 300 active contributors and 6 dedicated stewards.
 
 * Mentor Stipends $500 x 4 = $2000 (4 mentors x $500 each, 2 dedicated mentors per project)
 
-TOTAL: $14,000 
+**TOTAL: $14,000** 
 
 
 ***
