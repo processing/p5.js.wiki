@@ -71,7 +71,7 @@ As of March 2021, we have over 300 active contributors and 6 dedicated stewards.
 * Technical Writer: Improve Friendly Error System (FES) & Documentation $6000
 - Technical writer will improve documentation, provide updates to the FES overview doc and add comments inline to the code.
 
-Mentor Stipends $500 x 4 = $2000 (4 mentors x $500 each, 2 dedicated mentors per project)
+* Mentor Stipends $500 x 4 = $2000 (4 mentors x $500 each, 2 dedicated mentors per project)
 
 TOTAL: $14,000 
 
