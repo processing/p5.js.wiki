@@ -10,7 +10,7 @@ Applications will be reviewed on a rolling basis. The application will close on 
 
 Send us an email with the subject "GSoD Application" to `foundation @ processing.org` with the following information. You can copy and paste this into your email and fill it out there.
 
-### Basic Info
+### Application Questions
 
 * **Name:** 
 * **Email:** 
