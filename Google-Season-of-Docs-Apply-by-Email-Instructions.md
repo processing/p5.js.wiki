@@ -1,6 +1,6 @@
 ## Background
 
-Hello! p5.js is participating in Google Season of Docs this year, which means we are hiring two technical writers to help improve p5.js documentation. If you're a coder with writing knowledge or a writer with coding knowledge, this is a great opportunity to help lower the barrier to entry for new users or contributors to p5.js. There are two projects you can work on, either the New Contributor Onboarding Experience or the Friendly Errors System. You can read more about the projects and necessary skills here: https://github.com/processing/p5.js/wiki/Google-Season-of-Docs
+Hello! p5.js is participating in Google Season of Docs this year, which means we are hiring two technical writers to help improve p5.js documentation. If you're a coder with writing knowledge or a writer with coding knowledge, this is a great opportunity to help lower the barrier to entry for new users or contributors to p5.js. There are two projects you can work on, either the New Contributor Onboarding Experience or the Friendly Errors System. You can read more about the projects and necessary skills [here](https://github.com/processing/p5.js/wiki/Google-Season-of-Docs).
 
 The stipend is $6000 and you will have the support of two mentors as well as the support of the p5.js Project Leads evelyn masso and Qianqian Ye, and the p5.js Editor lead Cassie Tarakajian. Work is part-time from May 17, 2021 through November 12, 2021. 
 
