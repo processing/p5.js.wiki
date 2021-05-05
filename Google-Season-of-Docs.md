@@ -19,7 +19,6 @@ One of our top priorities for p5.js entails bolstering the diversity of contribu
 
 We hope to work with 2 technical writers on the Onboarding New Contributors project, one focusing on improving documentation for new p5.js contributors, and one focusing on improving the Friendly Error System (FES) and documentation.
 
-***
 
 ## p5.js Google Season of Docs 2021 Projects
 
