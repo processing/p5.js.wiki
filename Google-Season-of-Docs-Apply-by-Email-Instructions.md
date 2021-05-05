@@ -24,7 +24,6 @@ Send us an email with the subject "GSoD Application" to `foundation @ processing
 * **In what languages can you comfortably write technical documentation?** (For example: Spanish, English, Korean, etc.): 
 
 Please also include:
-* **A Cover Letter**
-Tell us a bit about why you’d like to work with us. What’s your relationship to the p5.js project and community? Limit: 300 words.
-* **A Resume or CV**: Attached in the email.
-* **A Writing Sample**: Please include a link to (or attach to this email) a sample of your writing. This can be a blog post, a pull request on GitHub, an article you published, or some other example of your technical writing. If you can’t include a link here, please upload a file below and write “see file” in this field.
+* **A Cover Letter** Tell us a bit about why you’d like to work with us. What’s your relationship to the p5.js project and community? Limit: 300 words.
+* **A Resume or CV** Attached in the email.
+* **A Writing Sample** Please include a link to (or attach to this email) a sample of your writing. This can be a blog post, a pull request on GitHub, an article you published, or some other example of your technical writing. If you can’t include a link here, please upload a file below and write “see file” in this field.
