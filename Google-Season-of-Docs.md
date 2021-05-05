@@ -5,7 +5,7 @@ The stipend is $6000 and you will have the support of two mentors, as well as th
 
 ## Application
 
-### 🌸 Please apply by filling this [form](https://forms.gle/166bmTCiWkBrkojv5) or [by email](https://github.com/processing/p5.js/wiki/Google-Season-of-Docs-Apply-by-Email-Instructions). 🌸 
+### 🌸 Please apply by filling this [form](https://forms.gle/166bmTCiWkBrkojv5) or by [email](https://github.com/processing/p5.js/wiki/Google-Season-of-Docs-Apply-by-Email-Instructions). 🌸 
 
 Applications will be reviewed on a rolling basis. The application will close on **May 12, 2021** at midnight around the world.
 
