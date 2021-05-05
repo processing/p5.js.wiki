@@ -39,8 +39,7 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Skills Required: JavaScript, familiarity with Github or version control
 * Difficulty: intermediate, advanced
 
-
-### + Expected Tasks
+**Expected Tasks:** 
 * Meet with the mentor to set project timeline and discuss expectations
 * Review README and developer documentation for usability of beginners 
 * Make sure contributor docs are updated and in accordance with the current software version
@@ -62,13 +61,6 @@ Please use Google Season of Docs [Timeline](https://developers.google.com/season
 **Possible Mentors:** 
 Stalgia Grigg, Evelyn Masso, Saber Khan, Aáron Montoya-Moraga, Kenneth Lim, and more.
 
-### + Measuring our success
-As of March 2021, we have over 300 active contributors and 6 dedicated stewards. After completing the Onboarding New Contributors Project, we hope to gain an increase in the following metrics: 
-
-* Increase number of new contributors by 5% (based on our current active contributor base) one year after project completion
-* Implementation of Onboarding New Contributors Project within two existing Processing Foundation programs, which are 1) the Creative Code Fest and 2) Processing Community Day 
-* Form a committee of 3-5 community members, in addition to the stewards, to focus on maintaining new user documentation
-* A public write-up or presentation of lessons learned and future recommendations or the community, prepared by the Technical Writer
 
 ### + Project Budget
 
