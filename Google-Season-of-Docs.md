@@ -13,7 +13,7 @@ Applications will be reviewed on a rolling basis. The application will close on 
 
 ## About p5.js Google Season of Docs
 
-_**If you have questions about an idea or need guidance on your application, please post to the [Processing Forum](https://discourse.processing.org/c/season-of-docs). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
+_**If you have questions about an idea or need guidance on your application, please post to the [Processing Forum](https://discourse.processing.org/c/p5js). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development. 
 
@@ -30,7 +30,7 @@ This project involves thinking about the experience for new contributors to the 
 * Difficulty: beginner, intermediate, or advanced
 
 ### 2. Improve Friendly Error System (FES) and documentation
-The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md), and adding comments inline to [the code](https://github.com/processing/p5.js/blob/main/src/core/error_helpers.js). Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
+The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md), and adding comments inline to [the code](https://github.com/processing/p5.js/tree/main/src/core/friendly_errors). Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
 * Expected Outcomes: Improvement of p5.js FES and documentation
 * Skills Required: JavaScript, familiarity with Github or version control
 * Difficulty: intermediate, advanced
