@@ -1,4 +1,4 @@
-As you have seen, `createCanvas` creates an HTML5 Canvas, a special element you can draw graphics into. However, p5.js can also be used to create and interact with HTML elements outside of the graphics canvas. This tutorial will explain how to do this and more with p5.dom.
+As you have seen, `createCanvas` creates an HTML5 Canvas, a special element you can draw graphics into. However, p5.js can also be used to create and interact with HTML elements outside of the graphics canvas. This tutorial will explain how to do this and more with p5.js.
 
 ## Storing pointers and calling methods
 
@@ -72,7 +72,7 @@ Note that the examples above refer to createCanvas(), but they work the same for
 
 ## Creating other HTML elements
 
-In addition to ```createCanvas(w, h)```, there are a number of other methods like `createDiv()`, `createP()`, `createA()`, etc (see the [reference](http://p5js.org/reference/#/libraries/p5.dom) for full listing). In the example below, a div with text is created, in addition to the graphics canvas, and the position is set for each.
+In addition to ```createCanvas(w, h)```, there are a number of other methods like `createDiv()`, `createP()`, `createA()`, etc (see the [reference](http://p5js.org/reference/) for full listing). In the example below, a div with text is created, in addition to the graphics canvas, and the position is set for each.
 
 ```javascript
 
@@ -135,7 +135,7 @@ function draw() {
 
 ## Creating HTML media elements
 
-There are also create methods for adding elements that deal with media—`createVideo()`, `createAudio()`, and `createCapture()`. These methods create a p5.MediaElement, which has some [additional methods](http://p5js.org/reference/#/p5.MediaElement) beyond those of a normal p5.Element. Again, while many features of HTML5 media are made accessible through the p5.dom API, there is [more native functionality](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement). Remember that you can use `.elt` to access the underlying element and access any of the native properties.
+There are also create methods for adding elements that deal with media—`createVideo()`, `createAudio()`, and `createCapture()`. These methods create a p5.MediaElement, which has some [additional methods](http://p5js.org/reference/#/p5.MediaElement) beyond those of a normal p5.Element. Again, while many features of HTML5 media are made accessible through the p5 API, there is [more native functionality](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement). Remember that you can use `.elt` to access the underlying element and access any of the native properties.
 
 The example below demonstrates toggling a video with a button, see it running [here](http://p5js.org/examples/dom-video.html).
 
@@ -169,7 +169,7 @@ Not all browsers will support these media capabilities, you can lookup which are
 
 ## Using createElement()
 
-The [p5.dom API](http://p5js.org/reference/#/libraries/p5.dom) supports a subset of all the HTML elements possible. If you'd like to add an element that does not have a specific create method, you can use the general `createElement()` method. The first argument to createElement is the tag name, and the second, optional argument is the content to be placed within the element. In the example before, an H1 heading element is created.
+The [p5.js API](http://p5js.org/) supports a subset of all the HTML elements possible. If you'd like to add an element that does not have a specific create method, you can use the general `createElement()` method. The first argument to createElement is the tag name, and the second, optional argument is the content to be placed within the element. In the example before, an H1 heading element is created.
 
 ```
 
@@ -455,7 +455,7 @@ function mousePressed() {
 }
 ```
 
-Also, you can remove the entire p5 sketch by calling `remove()`. This will remove the canvas and any elements created by p5.js or the p5.dom library. It will also stop the draw loop, remove any event listeners, and unbind any properties or methods from the window global scope. One variable, `p5` will be left in case you wanted to use it to create a new sketch. If you like, you can set `p5 = null` to remove all traces.
+Also, you can remove the entire p5 sketch by calling `remove()`. This will remove the canvas and any elements created by p5.js library. It will also stop the draw loop, remove any event listeners, and unbind any properties or methods from the window global scope. One variable, `p5` will be left in case you wanted to use it to create a new sketch. If you like, you can set `p5 = null` to remove all traces.
 
 ```javascript
 function setup() {
@@ -492,12 +492,6 @@ Syntax :
  // src: File path of the video
  // callback (optional): callback function, called when video is loaded
   createVideo(src, callback)
-```
-
-This function requires you include the p5.dom library. Add the following into the `<head>` of your index.html file: 
-
-```html
-<script language="javascript" type="text/javascript" src="path/to/p5.dom.js"></script>
 ```
 
 [More about HTML5 audio and video](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Using_HTML5_audio_and_video) & [More about createVideo()](https://p5js.org/reference/#/p5/createVideo).
@@ -551,12 +545,6 @@ More specific properties of the feed can be passed in a `Constraints` object. Se
 
 Security note: A new browser security specification requires that `getUserMedia`, which is behind `createCapture()`, only works when you're running the code locally, or on HTTPS. Learn more [here](https://stackoverflow.com/questions/34197653/getusermedia-in-chrome-47-without-using-https) and [here](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia).
 
-This function requires you include the p5.dom library. Add the following into the `<head>` of your index.html file:
-
-```html
-<script language="javascript" type="text/javascript" src="path/to/p5.dom.js"></script>
-```
-
 Syntax
 
 ```javascript
@@ -569,15 +557,11 @@ createCapture(type, callback)
 
 `Returns` : Object|p5.Element: capture video p5.Element .
 
-[Further information here](https://p5js.org/reference/#/libraries/p5.dom).
-
-
-
+[Further information here](https://p5js.org/reference/#/libraries/).
 
 ## What next?
 
-* There is a lot more you can do with this library than is covered here, so explore the methods and classes you find in the [reference](http://p5js.org/reference/#/libraries/p5.dom). 
+* There is a lot more you can do with this library than is covered here, so explore the methods and classes you find in the [reference](http://p5js.org/reference/). 
 * See more examples in the DOM section on the [examples page](http://p5js.org/examples/).
-* If you'd like to learn more about HTML and the DOM in general, see this [intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
 * This library is a bit experimental and in development, so if you find bugs or have suggestions please [post an issue](https://github.com/processing/p5.js/issues). 
 * The [forum](https://discourse.processing.org/) is the best place for more general programming questions.
