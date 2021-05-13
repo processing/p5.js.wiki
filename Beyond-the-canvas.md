@@ -580,4 +580,4 @@ createCapture(type, callback)
 * See more examples in the DOM section on the [examples page](http://p5js.org/examples/).
 * If you'd like to learn more about HTML and the DOM in general, see this [intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
 * This library is a bit experimental and in development, so if you find bugs or have suggestions please [post an issue](https://github.com/processing/p5.js/issues). 
-* The [forum](http://forum.Processing.org/two/) is the best place for more general programming questions.
+* The [forum](https://discourse.processing.org/) is the best place for more general programming questions.
