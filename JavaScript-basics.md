@@ -821,7 +821,7 @@ Because array names are a "reference" to a memory location, the statement (*) ab
 * `++` add one shorthand
 * `--` subtract one shorthand
 
-These operators have shortcut styles, occasionally useful.
+These operators have shortcut styles, sometimes useful, especially the `a += b` and 'a -= b` shortcuts.
 * `a = 1` 
 * `a += 5`  Same as a = a + 5. a now 6
 * `a -= 4`  a now 2
@@ -830,6 +830,26 @@ These operators have shortcut styles, occasionally useful.
 * `a %= 2`  a now 1
 * `b = a++` b is 1, a is 2 - the ++ was done after the assignment
 * `b = ++a` b is 3, a is 3 - the ++ was done before the assignment. Similarly for -- &nbsp; Use these carefully, "out by one" oversights happen easily.
+
+### Destructuring Assignments
+
+A recent addition to JavaScript. A nice shorthand to assign a list of data, or an explicit array, or object, to a series of variables. The array/object on the RHS is "destructured" into the list on the LHS. 
+
+```javascript
+let a, b, c;
+[a, b, c] = [1, 22, 333];
+console.log(b, c);                    // prints 22 333
+
+let name1, name2;
+[name1, name2] = getNicknameArray();  
+console.log(name1, name2);            // could print "Jimbo Jacko"             
+
+let obj = { "key1" : 123, "key2" : 456 };
+let { key1, key2 } = obj;
+console.log(key1, key2);              // shows "123 456"   
+```
+The destructuring of objects is slightly tricky, see https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+
 
 ### Relational, ie. comparisons
 
