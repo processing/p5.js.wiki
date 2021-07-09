@@ -329,13 +329,14 @@ let firstChar = str.charAt(0);
 
 **str[index]**
 
-JavaScript now allows a direct index operation on a string. Web commentary says this could be 2x faster than `charAt()`. Again rarely an issue.
+JavaScript now allows a direct index operation on a string. Web commentary says this could be 2x faster than `charAt()`. Again rarely an issue. Also, it's a read-only method, you can't change a character in a string this way.
 
 ```javascript
 let str = "Covid-19";
 let c1 = str.charAt(2);
 let c2 = str[4];
 console.log(c1, c2);             // prints "v d"
+str[4] = "z";                    // error
 ```             
 
 
