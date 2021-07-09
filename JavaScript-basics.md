@@ -319,16 +319,38 @@ let str = "Bananas are yellow";
 let newStr = str.substr(12, 4);    // "yell"
 ```
 
+**charAt(index)**
+
+An efficient way to get one character. Web commentary says it may be 5x or 10x faster than `str.substring(pos, 1)`. This will rarely be a big issue, but it could be if you have terrible code extracting one character from a string, billions of times.
+ 
+```javascript
+let firstChar = str.charAt(0);
+```
+
+**str[index]**
+
+JavaScript now allows a direct index operation on a string. Web commentary says this could be 2x faster than `charAt()`. Again rarely an issue.
+
+```javascript
+let str = "Covid-19";
+let c1 = str.charAt(2);
+let c2 = str[4];
+console.log(c1, c2);             // prints "v d"
+```             
+
+
 **toLowerCase(), toUpperCase()**
 
-These functions convert the string to all lower or all upper case.
+These functions convert the string to all lower or all upper case. Disappointingly there is no `toTitleCase()`.
 
 ```javascript
 let str = "I like to eat apples.";
 let lowerStr = str.toLowerCase();
-console.log(lowerStr); // "i like to eat apples."
+console.log(lowerStr);   // "i like to eat apples."
 let upperStr = str.toUpperCase();
-console.log(upperStr); // "I LIKE TO EAT APPLES."
+console.log(upperStr);   // "I LIKE TO EAT APPLES."
+let titleStr = str.toTitleCase();
+console.log(titleStr);   // should print "I Like To Eat Apples." but in fact fails.
 ```
 **split(separator)**
 
