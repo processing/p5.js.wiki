@@ -47,10 +47,7 @@ In addition to organizing and modifying the current documentation, this project 
 
 
 ### Time estimate
-We estimate that this project will take approximately 280 hours.
-* Month 1: Review all current contributor docs and propose a new organizing structure. Begin researching the needs of new contributor docs.
-* Month 2: Make sure contributor docs are updated and in accordance with the current software version. Begin creating new contributor docs based on research
-* Month 3: Re-structure the contributor doc organization, finish updating documentation, prepare project findings presentation (live presentation or blog post to Processing Foundation Medium publication). 
+We estimate that this project will take approximately 280 hours. 
 
 ### Personnel
 p5.js community has identified Kenneth Lim as the technical writer. Kenneth has been an active contributor to p5.js codebase, p5.js website, p5.js translation documentations, and was also a mentor for Season of Docs in 2021. 
