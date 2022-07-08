@@ -50,9 +50,13 @@ In addition to organizing and modifying the current documentation, this project 
 We estimate that this project will take approximately 280 hours. 
 
 ### Personnel
+Technical Writer: [Kenneth Lim](https://github.com/limzykenneth)
+
 p5.js community has identified Kenneth Lim as the technical writer. Kenneth has been an active contributor to p5.js codebase, p5.js website, p5.js translation documentations, and was also a mentor for Season of Docs in 2021. 
 
-Possible Mentors: Aáron Montoya-Moraga, Qianqian Ye, Stalgia Grigg
+Mentors: [Dr Peaks Krafft](https://twitter.com/_pmkr), [Louis McCallum](https://twitter.com/louismccallum)
+
+With support from p5.js Project Lead: Qianqian Ye.
 
 ## Measuring your project’s success
 <!--THow will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?-->
