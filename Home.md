@@ -33,7 +33,7 @@ The [README](https://github.com/processing/p5.js/blob/main/contributor_docs/READ
 ## Season of Docs
 p5.js has been participating in [Season of Docs](https://developers.google.com/season-of-docs) since 2021.
 ### Season of Docs 2022 
-* [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2022-Organization-Application---p5.js)
+* [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2022-Organization-Application---p5.js): Organize and Develop p5.js Contributor Docs
 ### Season of Docs 2021 
 * [Case Study](https://docs.google.com/document/d/1BOSYi_aBy-ABA8qTIjVwPsL6VAXhjx5ccZPWEbOUQ-M/edit): New Contributor Onboarding and Friendly Error System Documentation
 
