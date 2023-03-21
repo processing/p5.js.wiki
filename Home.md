@@ -33,9 +33,12 @@ The [README](https://github.com/processing/p5.js/blob/main/contributor_docs/READ
 ## Season of Docs
 p5.js has been participating in [Season of Docs](https://developers.google.com/season-of-docs) since 2021.
 ### Season of Docs 2022 
+* [Case Study](https://github.com/processing/p5.js/wiki/p5.js-2022-Google-Season-of-Docs-Case-Study): Organize and Develop p5.js Contributor Docs
 * [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2022-Organization-Application---p5.js): Organize and Develop p5.js Contributor Docs
 ### Season of Docs 2021 
 * [Case Study](https://docs.google.com/document/d/1BOSYi_aBy-ABA8qTIjVwPsL6VAXhjx5ccZPWEbOUQ-M/edit): New Contributor Onboarding and Friendly Error System Documentation
+* [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2021-Organization-Application---p5.js): New Contributor Onboarding and Friendly Error System Documentation
+
 
 ## License
 p5.js is licensed under the [GNU Lesser General Public License v2.1](https://github.com/processing/p5.js/blob/374acfb44588bfd565c54d61264df197d798d121/license.txt)
