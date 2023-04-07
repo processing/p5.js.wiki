@@ -42,9 +42,11 @@ Work that is out-of-scope for this project:
 * Commitment to community building
 
 ### Personnel
-Possible Writer: [Nick McIntyre](https://github.com/nickmcintyre)
+_**Update on April 7: We have identified writer and mentor for 2023, which are shown below.**_
 
-Possible Mentor: [Dave Pagurek](https://github.com/davepagurek)
+Writer: [Nick McIntyre](https://github.com/nickmcintyre)
+
+Mentor: [Dave Pagurek](https://github.com/davepagurek)
 
 With support from p5.js Project Lead: [Qianqian Ye](https://github.com/Qianqianye)
 
