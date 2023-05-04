@@ -42,11 +42,13 @@ Work that is out-of-scope for this project:
 * Commitment to community building
 
 ### Personnel
-_**Update on April 7: We have identified writer and mentor for 2023, which are shown below.**_
+_**Update on May 4: We have hired the technical writer, mentor and advisor for 2023, which are shown below.**_
 
 Writer: [Nick McIntyre](https://github.com/nickmcintyre)
 
 Mentor: [Dave Pagurek](https://github.com/davepagurek)
+
+Advisor: [Jaleesa Trapp](https://www.media.mit.edu/people/jaleesat/overview/)
 
 With support from p5.js Project Lead: [Qianqian Ye](https://github.com/Qianqianye)
 
