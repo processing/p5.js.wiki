@@ -3,7 +3,7 @@ Some functionality (loading external files, for example) works as expected when 
 For the beginners coming from the [Get Started](https://p5js.org/get-started/) page, if you opted for [Sublime Text Editor](https://www.sublimetext.com/), a very simple way to set up a Local Server, without having to  know the Command Line interface, is to use the [Browser Sync](https://packagecontrol.io/packages/Browser%20Sync) plugin for Sublime Text 3.
 
 # Brackets editor
-If you use the free and open source [Brackets editor](http://brackets.io) to write your code, a local server comes built in. With your HTML file open, select File > Live Preview (or click the "lightning bolt" icon). Brackets will launch Chrome and open your file in a new tab.
+If you use the free and open source [Brackets editor](http://brackets.io) to write your code, a local server comes built in. With your HTML file open, select File > Live Preview (or click the "lightning bolt" ⚡️ icon). Brackets will launch Chrome and open your file in a new tab.
 
 # Web Server for Chrome extension
 
@@ -48,7 +48,7 @@ Then visit `http://localhost:8000` on your browser.
 
 Unfortunately the python simple server is very slow. Loading a local page will often stall and it can't stream video and has trouble with even medium size files like an 8MB mp3 for example. However, it should suffice for loading in most text files, fonts and most images.
 
-## Node http-server 
+# Node http-server 
 
 An alternative is node.js `http-server`. It is much faster than python simple server while requiring a little bit of setup. Just 3 simple steps:
 
