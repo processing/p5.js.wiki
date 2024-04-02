@@ -5,7 +5,7 @@ p5.js has been participating in [Season of Docs](https://developers.google.com/s
 * [Organization Application]():
 
 ### Season of Docs 2023 
-* [Case Study](https://docs.google.com/document/d/1CUdWiUtPJ66seFq_X_nwFUcUnow2eH8Sl2am_HFnm0E/edit): Organize and Develop Improve p5.js Reference and Example Docs
+* [Case Study](https://docs.google.com/document/d/1CUdWiUtPJ66seFq_X_nwFUcUnow2eH8Sl2am_HFnm0E/edit): Improve p5.js Reference and Example Docs
 * [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2023-Organization-Application:-p5.js): Improve p5.js Reference and Example Docs
 
 ### Season of Docs 2022 
