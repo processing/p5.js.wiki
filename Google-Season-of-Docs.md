@@ -2,7 +2,7 @@
 p5.js has been participating in [Season of Docs](https://developers.google.com/season-of-docs) since 2021.
 
 ### Season of Docs 2024 
-* [Organization Application]():
+* [Organization Application](https://github.com/processing/p5.js/wiki/Season-of-Docs-2024-Organization-Application:-p5.js): Create p5.js Critical AI Tutorials
 
 ### Season of Docs 2023 
 * [Case Study](https://docs.google.com/document/d/1CUdWiUtPJ66seFq_X_nwFUcUnow2eH8Sl2am_HFnm0E/edit): Improve p5.js Reference and Example Docs
