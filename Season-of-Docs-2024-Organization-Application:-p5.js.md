@@ -101,7 +101,7 @@ The project itself will take approximately about six months to complete, with 25
 Our proposed budget:
 | Budget Item                                                           | Amount  | Running Total | Notes |
 |-----------------------------------------------------------------------|---------|---------------|-------|
-| Technical Writer -   | $13,000 | $13,000       | |
+| Technical Writer Stipend   | $13,000 | $13,000       | |
 | Mentor Stipend                                                       | $1,500  | $14,500       |       |
 | Advisor Stipend                                          | $500  | $15,000       |     |
 | TOTAL                                                                 |         | $15,000       |       |
