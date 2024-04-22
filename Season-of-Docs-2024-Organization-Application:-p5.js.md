@@ -48,7 +48,7 @@ Work that is out-of-scope for this project:
 * Commitment to community building
 
 ### Personnel
-Possible Writer: [Sarah Ciston](https://www.hiig.de/en/sarah-ciston/)
+Hired Writer: [Sarah Ciston](https://www.hiig.de/en/sarah-ciston/)
 
 Possible Mentor: [Emily Martinez](https://somethingnothing.me/)
 
