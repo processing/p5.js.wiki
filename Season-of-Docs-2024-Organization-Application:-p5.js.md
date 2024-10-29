@@ -103,8 +103,8 @@ Our proposed budget:
 |-----------------------------------------------------------------------|---------|---------------|-------|
 | Technical Writer Stipend   | $13,000 | $13,000       | |
 | Mentor Stipend                                                       | $1,000  | $14,000       |       |
-| Advisor Stipend                                          | $500  | $15,000       |     |
-| Community Testers Honorarium                                        | $500  | $14,500       |     |
+| Advisor Stipend                                          | $500  | $14,500       |     |
+| Community Testers Honorarium                                        | $500  | $15,000       |     |
 | TOTAL                                                                 |         | $15,000       |       |
 
 TOTAL: 15000.00
