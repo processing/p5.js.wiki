@@ -28,7 +28,7 @@ https://toolness.github.io/p5.js-widget/
 These are just a few of the best I've tried, there are many tools like these that fit different needs and situations.
 
 #### Ace editor
-The examples on the [learn page](http://p5js.org/learn/#examples) use [ace editor](http://ace.c9.io/#nav=about) rather than the render.js script because it's less hacky and has better support for editing (it includes linting, dynamic code highlighting, etc). This one requires a little custom configuration, there is a tutorial to get you started here: http://ace.c9.io/#nav=howto. 
+The examples on the [learn page](http://archive.p5js.org/learn/#examples) use [ace editor](http://ace.c9.io/#nav=about) rather than the render.js script because it's less hacky and has better support for editing (it includes linting, dynamic code highlighting, etc). This one requires a little custom configuration, there is a tutorial to get you started here: http://ace.c9.io/#nav=howto. 
 
 #### CodePen
 
