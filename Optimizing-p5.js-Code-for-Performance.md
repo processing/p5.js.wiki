@@ -7,7 +7,7 @@
     1.  [Frames Per Second (FPS)](#frames-per-second-fps)
     2.  [Manual Profiling](#manual-profiling)
     3.  [Automated Profiling](#automated-profiling)
-    4.  [Benchmarking](https://github.com/processing/p5.js/wiki/Benchmarking-p5.js)
+    4.  [Benchmarking](#benchmarking)
 3.  [p5 Performance Tips](#p5-performance-tips)
     1.  [Disable the Friendly Error System](#disable-the-friendly-error-system-fes)
     2.  [Switch Platforms](#switch-platforms)
